@@ -1,0 +1,331 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Tran Minh Duong
+  headline: AI Research Engineer
+  # location: Hanoi
+  email: minhduongqo@gmail.com
+  photo: 
+  phone: +84-961-264-447
+  website: https://tmdeptrai.vercel.app/
+  social_networks:
+    - network: LinkedIn
+      username: tran-minh-duong
+    - network: GitHub
+      username: tmdeptrai
+  custom_connections:
+  sections:
+    about_me:
+      - Well-qualified AI Research Engineer specializing in compact Vision-Language Models (VLMs), edge perception, and model optimization (PEFT, AWQ/INT4 quantization, hardware-aware deployment).
+      - Proven track record in benchmarking multimodal reasoning under constrained latency budgets, with peer-reviewed publications in Scientific Reports (Nature Portfolio) and Springer LNCS. Strong foundations in evaluation design, failure mode auditing, and empirical research methodologies.
+
+    education:
+      - institution: La Rochelle University
+        area: Informatique
+        degree: BSc
+        date:
+        start_date: 2025-09
+        end_date: 2026-06
+        location: La Rochelle, France
+        summary:
+        highlights:
+          - "**Valedictorian** (Ranked 1st in cohort) | GPA: 17.05/20 (≈ 3.78/4)"
+          - "Thesis: \"Historical Fidelity in OCR Post-Correction: A Comparative Study of Parameter-Efficient Fine-Tuned LLMs and Seq2Seq Models\""
+
+      - institution: University of Science and Technology of Hanoi
+        area: ICT (Double Degree)
+        degree: BSc
+        date:
+        start_date: 2023-09
+        end_date: 2026-06
+        location: Hanoi, Vietnam
+        summary:
+        highlights:
+          - "**Valedictorian** (Ranked [1st of entire graduating class](https://www.facebook.com/photo/?fbid=1069812152258421&set=pcb.1069812505591719)) | GPA: 18.0/20 (≈ 3.89/4)"
+          - "Awarded 100% Merit Scholarship for 2 consecutive years"
+
+    publications:
+      - title: 'Towards Efficient Context-Aware Classification with Compact VLM Architectures: Indoor Fire Case Study'
+        authors:
+          - Anh Tuan Giang, Nhat Quang Doan, **Minh Duong Tran**, et al. 
+        doi: https://doi.org/10.1038/s41598-026-48743-5
+        url: https://doi.org/10.1038/s41598-026-48743-5
+        journal: Scientific Reports (Nature Portfolio, 2026)
+        date: 2026-04
+
+      - title: 'Metadata as Prompt Context for Historical OCR Post-Correction'
+        authors:
+          - '**Minh Duong Tran**, Emanuela Boros, Antoine Doucet'
+        journal: 'Proceedings of the 28th International Conference on Asia-Pacific Digital Libraries (ICADL 2026), Springer LNCS (Accepted, Oral Presentation Dec 2026)'
+        # url: https://github.com/tmdeptrai/hipe-ocrepair-llm
+        date: 2026-12
+
+    skills:
+      - label: Vision & Multimodal
+        details: Compact VLMs (Qwen2.5-VL, InternVL), Context-Aware Scene Understanding, OpenCV
+      - label: Optimization & Edge
+        details: Quantization (AWQ, INT4/NF4), PEFT/LoRA, vLLM, Latency/Throughput Profiling, NVIDIA Jetson
+      - label: Frameworks & Tools
+        details: PyTorch, Hugging Face (Transformers, Accelerate), Linux (Ubuntu), Git, Weights & Biases, Docker
+      - label: Methodologies & Eval
+        details: Supervised Fine-Tuning (SFT), Benchmark Construction, Failure Mode Auditing, Automated Evaluation Gates
+      - label: Languages & APIs
+        details: Python (proficient), C++, SQL, Bash, FastAPI, REST
+      - label: Foreign Languages
+        details: English C1 (IELTS 7.5), French B2 (DELF B2)
+ 
+    experience:
+      - company: FPT Software Innovation
+        position: Junior AI Engineer
+        date:
+        start_date: 2026-06
+        end_date: present
+        location: Hanoi, Vietnam
+        summary: Develop production AI systems, focusing on robust execution pipelines, context engineering, and high-throughput retrieval.
+        highlights:
+          - Built an end-to-end developer tool utilizing an **orchestrator/worker architecture**, context engineering, and reusable artifacts to accelerate legacy codebase migration
+          - Designed enterprise retrieval pipelines fusing hybrid search (dense + sparse) via **Reciprocal Rank Fusion (RRF)** and cross-encoder re-ranking for reliable context retrieval
+          - Engineered multi-tool execution pipelines with structured schemas and **human-in-the-loop** verification gates to ensure deterministic tool invocation
+          - Hardened AI services with input guardrails, token lifecycle monitoring, and security protocols to defend against prompt injection and unhandled edge inputs
+          - Contributed **50+ modular AI components** (Skills, custom MCP servers, and automated pipelines) recognized across internal innovation initiatives
+
+      - company: ICTLab - USTH
+        position: AI Research Assistant
+        date:
+        start_date: 2024-09
+        end_date: 2025-08
+        location: Hanoi, Vietnam
+        summary: Investigated compact VLM deployment, contextual scene reasoning, and edge latency trade-offs for indoor hazard perception.
+        highlights:
+          - Co-authored Q1 research in **Scientific Reports (Nature Portfolio)** and open-sourced the [ContextFire-VLM dataset & benchmark](https://github.com/tmdeptrai/ContextFire-VLM)
+          - Formulated experimental hypotheses and established reproducible baselines; inspected model degradation and error modes across FP16 vs. AWQ/INT4 quantization
+          - Investigated contextual reasoning boundaries vs. dataset shortcuts, establishing an evaluation framework that systematically differentiated fire-like distractors (candles, heaters, glare) from genuine hazards
+          - Fine-tuned compact VLMs (Qwen2.5-VL, InternVL) using **PEFT/LoRA**, boosting contextual accuracy from **60% to 88.4%** while profiling edge latency under 300ms on NVIDIA Jetson / T4
+
+      - company: L3i - La Rochelle Université
+        position: AI Researcher
+        date:
+        start_date: 2026-03
+        end_date: 2026-06
+        location: La Rochelle, France
+        summary: Conducted empirical research on sequence modeling and contextual conditioning for historical document preservation.
+        highlights:
+          - Investigated decoder-only and seq2seq architectures for document post-correction under constrained compute
+          - Optimized Qwen3 and BART via **PEFT/QLoRA**, reducing baseline error rates by **up to 50%**
+          - Formulated a 5-class qualitative error taxonomy to evaluate hallucinations, entity drift, and historical preservation failures
+
+    projects:
+      - |
+        **[ContextFire-VLM: Context-Aware Hazard Perception & Edge Benchmarking](https://github.com/tmdeptrai/ContextFire-VLM)**
+
+        *Accepted Research Codebase (Scientific Reports, Nature Portfolio 2026)*
+        - Curated a multimodal benchmark of 10,000+ labeled frames specifically designed to diagnose camera failure modes (distinguishing domestic heat sources like candles/heaters/glare from genuine fire hazards)
+        - Fine-tuned compact VLMs (Qwen2.5-VL-3B/7B, InternVL2-2B/4B) via **PEFT/LoRA** and 4-bit AWQ quantization, improving contextual classification accuracy from **60% to 88.4%**
+        - Profiled camera-to-inference pipelines using OpenCV and vLLM, establishing reproducible latency benchmarks (**sub-300ms frame latency** on NVIDIA Jetson / T4)
+        - **Techstack**: PyTorch, Hugging Face, PEFT/LoRA, AWQ Quantization, vLLM, OpenCV, Docker
+
+      - |
+        **[HIPE-OCRepair](https://github.com/tmdeptrai/hipe-ocrepair-llm)**
+
+        *Accepted Research Codebase (ICADL 2026, Springer LNCS)*
+        - Benchmarked decoder-only (Qwen3-4B/8B) and seq2seq (BART/mBART) across 100k+ historical lines in French, German, and English on the multilingual HIPE-OCRepair benchmark
+        - Formulated metadata-as-context conditioning (document date, type, domain), achieving up to **50% relative reduction in Character Error Rate (CER)** and **Word Error Rate (WER)** over vanilla OCR baselines
+        - Formulated a 5-class qualitative taxonomy to analyze hallucinations, entity drift, and historical syntax retention
+        - **Techstack**: PyTorch, Hugging Face Transformers, PEFT/QLoRA, bitsandbytes (4-bit NF4), Weights & Biases
+
+      - |
+        **[Serverless Advanced Hybrid RAG on AWS](https://github.com/tmdeptrai/rag-on-aws)**
+
+        *Production MLOps, Neo4j + Pinecone, DeepEval*
+        - Architected advanced hybrid retrieval pipeline combining hypothetical document query rewriting (HyDE), dense vector search (Pinecone), and multi-hop knowledge graph traversal (Neo4j)
+        - Implemented **Reciprocal Rank Fusion (RRF)** followed by a cross-encoder re-ranker (bge-reranker-large), lifting **Recall@5 from 71.3% to 89.6%** and NDCG@10 to 0.86
+        - Integrated automated CI/CD evaluation test suite using DeepEval (LLM-as-a-Judge), tracking and enforcing **>92% Faithfulness** and **>88% Answer Relevancy** thresholds prior to deployment
+        - Built parallelized chunking & embedding ingestion pipeline using AWS Lambda and S3, sustaining **sub-250ms end-to-end retrieval latency** at **<$1.20/month** operational cost
+        - **Techstack**: Terraform, AWS (Lambda, S3, ECR), Neo4j Aura, Pinecone, Cross-Encoder Reranker, DeepEval, Docker
+
+    certifications:
+      - name: '[AWS Certified Solution Architect Associate (AWS-SAA-C03)](https://www.credly.com/badges/cf63f3c0-9e57-44f3-8dd0-ab14b22f1624/public_url)'
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 1.4cm
+    bottom_margin: 1.4cm
+    left_margin: 1.8cm
+    right_margin: 1.8cm
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(0, 0, 0)
+    name: rgb(0, 79, 144)
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
+    footer: rgb(128, 128, 128)
+    top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.55em
+    alignment: justified
+    date_and_location_column_alignment: right
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+    font_size:
+      body: 9.8pt
+      name: 28pt
+      headline: 9.8pt
+      connections: 9.8pt
+      section_titles: 1.35em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+  links:
+    underline: false
+    show_external_link_icon: true
+  header:
+    alignment: center
+    photo_width: 3.5cm
+    photo_position: left
+    photo_space_left: 0.4cm
+    photo_space_right: 0.4cm
+    space_below_name: 0.5cm
+    space_below_headline: 0.5cm
+    space_below_connections: 0.5cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ''
+      space_between_connections: 0.3cm
+  section_titles:
+    type: with_partial_line
+    line_thickness: 0.5pt
+    space_above: 0.4cm
+    space_below: 0.25cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 0.9em
+    space_between_text_based_entries: 0.3em
+    show_time_spans_in:
+      - about_me
+  entries:
+    date_and_location_width: 3.4cm
+    side_space: 0cm
+    space_between_columns: 0.1cm
+    allow_page_break: false
+    short_second_row: true
+    degree_width: 1cm
+    summary:
+      space_above: 0cm
+      space_left: 0cm
+    highlights:
+      bullet: •
+      nested_bullet: •
+      space_left: 0.15cm
+      space_above: 0cm
+      space_between_items: 0cm
+      space_between_bullet_and_text: 0.5em
+  templates:
+    footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+    top_note: '*LAST_UPDATED CURRENT_DATE*'
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+    one_line_entry:
+      main_column: '**LABEL:** DETAILS'
+    education_entry:
+      main_column: |-
+        **INSTITUTION**, AREA
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: '**DEGREE**'
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: ''
+    experience_entry:
+      main_column: |-
+        **COMPANY**, POSITION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        URL (JOURNAL)
+      date_and_location_column: DATE
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: present
+  phrases:
+    degree_with_area: DEGREE in AREA
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - June
+    - July
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec
+  month_names:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output_cmc_ati
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: NAME - CV

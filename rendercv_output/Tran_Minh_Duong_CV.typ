@@ -6,7 +6,7 @@
   name: "Tran Minh Duong",
   title: "Tran Minh Duong - CV",
   footer: context { [#emph[Tran Minh Duong -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Sept 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 9,
-    day: 16,
+    month: 12,
+    day: 8,
   ),
 )
 
@@ -155,7 +155,7 @@ Bridging empirical research with scalable production systems, with first-author\
 
     #strong[Minh Duong Tran], Emanuela Boros, Antoine Doucet
 
-    (Proceedings of the 28th International Conference on Asia-Pacific Digital Libraries (ICADL 2026), Springer LNCS (Accepted, Oral Presentation Dec 2026))
+    #link("https://doi.org/10.1007/978-981-92-8487-0_5")[10.1007\/978-981-92-8487-0\_5] (In Intelligence and Equity: Shaping the Future of Knowledge (ICADL 2026), Springer LNCS)
 
   ],
   [
@@ -170,7 +170,7 @@ Bridging empirical research with scalable production systems, with first-author\
 
     Anh Tuan Giang, Nhat Quang Doan, #strong[Minh Duong Tran], et al.
 
-    #link("https://doi.org/https://doi.org/10.1038/s41598-026-48743-5")[https:\/\/doi.org\/10.1038\/s41598-026-48743-5] (Scientific Reports (Nature Portfolio, 2026))
+    #link("https://doi.org/10.1038/s41598-026-48743-5")[10.1038\/s41598-026-48743-5] (Scientific Reports (Nature Portfolio, 2026))
 
   ],
   [

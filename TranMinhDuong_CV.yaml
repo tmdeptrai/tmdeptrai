@@ -45,18 +45,21 @@ cv:
 
 
     publications:
-      - title: 'Metadata as Prompt Context for Historical OCR Post-Correction'
+      - title: Metadata as Prompt Context for Historical OCR Post-Correction
         authors:
-          - '**Minh Duong Tran**, Emanuela Boros, Antoine Doucet'
-        journal: 'Proceedings of the 28th International Conference on Asia-Pacific Digital Libraries (ICADL 2026), Springer LNCS (Accepted, Oral Presentation Dec 2026)'
-        # url: https://github.com/tmdeptrai/hipe-ocrepair-llm
+          - "**Minh Duong Tran**"
+          - Emanuela Boros
+          - Antoine Doucet
+        journal: "In Intelligence and Equity: Shaping the Future of Knowledge (ICADL 2026), Springer LNCS"
+        doi: 10.1007/978-981-92-8487-0_5
         date: 2026-12
 
       - title: 'Towards Efficient Context-Aware Classification with Compact VLM Architectures: Indoor Fire Case Study'
         authors:
-          - Anh Tuan Giang, Nhat Quang Doan, **Minh Duong Tran**, et al. 
-        doi: https://doi.org/10.1038/s41598-026-48743-5
-        url: https://doi.org/10.1038/s41598-026-48743-5
+          - Anh Tuan Giang
+          - Nhat Quang Doan
+          - "**Minh Duong Tran**, et al."
+        doi: 10.1038/s41598-026-48743-5
         journal: Scientific Reports (Nature Portfolio, 2026)
         date: 2026-04
 

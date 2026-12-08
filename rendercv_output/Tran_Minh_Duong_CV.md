@@ -52,7 +52,7 @@ Dec 2026
 
 **Minh Duong Tran**, Emanuela Boros, Antoine Doucet
 
- (Proceedings of the 28th International Conference on Asia-Pacific Digital Libraries (ICADL 2026), Springer LNCS (Accepted, Oral Presentation Dec 2026))
+[10.1007/978-981-92-8487-0_5](https://doi.org/10.1007/978-981-92-8487-0_5) (In Intelligence and Equity: Shaping the Future of Knowledge (ICADL 2026), Springer LNCS)
 
 
 
@@ -62,7 +62,7 @@ Apr 2026
 
 Anh Tuan Giang, Nhat Quang Doan, **Minh Duong Tran**, et al.
 
-[https://doi.org/10.1038/s41598-026-48743-5](https://doi.org/https://doi.org/10.1038/s41598-026-48743-5) (Scientific Reports (Nature Portfolio, 2026))
+[10.1038/s41598-026-48743-5](https://doi.org/10.1038/s41598-026-48743-5) (Scientific Reports (Nature Portfolio, 2026))
 
 
 

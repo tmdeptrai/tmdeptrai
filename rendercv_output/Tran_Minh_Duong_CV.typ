@@ -93,7 +93,7 @@
 #connections(
   [#link("mailto:minhduongqo@gmail.com", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[minhduongqo\@gmail.com]]],
   [#link("tel:+84-961-264-447", icon: false, if-underline: false, if-color: false)[#connection-with-icon("phone")[0961 264 447]]],
-  [#link("https://tmdeptrai.vercel.app/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[tmdeptrai.vercel.app]]],
+  [#link("https://tranminhduong.dev", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[tranminhduong.dev]]],
   [#link("https://linkedin.com/in/tran-minh-duong", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[tran-minh-duong]]],
   [#link("https://github.com/tmdeptrai", icon: false, if-underline: false, if-color: false)[#connection-with-icon("github")[tmdeptrai]]],
 )

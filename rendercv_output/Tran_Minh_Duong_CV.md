@@ -2,7 +2,7 @@
 
 - Phone: +84 961 264 447
 - Email: [minhduongqo@gmail.com](mailto:minhduongqo@gmail.com)
-- Website: [tmdeptrai.vercel.app](https://tmdeptrai.vercel.app/)
+- Website: [tranminhduong.dev](https://tranminhduong.dev)
 - LinkedIn: [tran-minh-duong](https://linkedin.com/in/tran-minh-duong)
 - GitHub: [tmdeptrai](https://github.com/tmdeptrai)
 
